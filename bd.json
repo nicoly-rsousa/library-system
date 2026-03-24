@@ -1,0 +1,62 @@
+{
+  "usuarios": [
+    {
+      "id": "bf63db18-adc8-4755-8bff-31fb3e5abe8f",
+      "nome": "Nicoly Rodrigues",
+      "email": "nicolyrrh@gmail.com",
+      "telefone": "32998585498"
+    },
+    {
+      "id": "5a660e6b-8e28-4c25-bd75-47c542f1a656",
+      "nome": "NICOLY RODRIGUES DE SOUSA",
+      "email": "0001204745@senaimgaluno.com.br",
+      "telefone": "33333"
+    },
+    {
+      "id": "c0b431c5-123a-4439-85f9-a508d7165c1b",
+      "nome": "Rodrigues De Sousa",
+      "email": "nicolyr1@gmail.com",
+      "telefone": "32998685498"
+    }
+  ],
+  "livros": [
+    {
+      "id": "163def53-ff13-46fa-abbe-718a2eb31d7e",
+      "titulo": "mm",
+      "genero": "f",
+      "autor": "f",
+      "quantidade": 1,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "b4a54df4-4db3-47a9-b9f0-9b045c2028a3",
+      "titulo": "1",
+      "genero": "1",
+      "autor": "1",
+      "quantidade": 2,
+      "qtdEmprestados": 0
+    }
+  ],
+  "emprestimos": [
+    {
+      "id": "1d8da1ca-450c-4013-b7df-01b306560da4",
+      "usuarioId": "bf63db18-adc8-4755-8bff-31fb3e5abe8f",
+      "livrosIds": [
+        "163def53-ff13-46fa-abbe-718a2eb31d7e"
+      ],
+      "dataEmprestimo": "2026-03-23",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-24"
+    },
+    {
+      "id": "764558ab-6e83-44bc-a586-db9b84f0477b",
+      "usuarioId": "bf63db18-adc8-4755-8bff-31fb3e5abe8f",
+      "livrosIds": [
+        "163def53-ff13-46fa-abbe-718a2eb31d7e"
+      ],
+      "dataEmprestimo": "2026-03-23",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-24"
+    }
+  ]
+}
